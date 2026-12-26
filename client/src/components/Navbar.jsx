@@ -172,7 +172,7 @@ export default function Navbar() {
 
                      <h1 className="text-sm font-black tracking-tight text-[#fff4e3] sm:text-lg">
 
-                        Sunrise Public School
+                        Demo Public School
 
                      </h1>
 
